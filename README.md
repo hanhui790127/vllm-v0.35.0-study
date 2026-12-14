@@ -109,3 +109,4 @@ If you use vLLM for your research, please cite our [paper](https://arxiv.org/abs
 ## Media Kit
 
 - If you wish to use vLLM's logo, please refer to [our media kit repo](https://github.com/vllm-project/media-kit)
+- [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/hanhui790127/vllm-v0.35.0-study)
